@@ -1,0 +1,5 @@
+devops@cloudshell:~ (elite-frame-493512-c9)$ cd ~
+git clone https://github.com/bukdan/micros_umkm.git
+cd micros_umkm
+fatal: destination path 'micros_umkm' already exists and is not an empty directory.
+devops@cloudshell:~/micros_umkm (elite-frame-493512-c9)$ 
